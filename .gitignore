@@ -1,0 +1,367 @@
+# ===========================================
+# Spring Boot Application
+# ===========================================
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Spring Boot
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# ===========================================
+# IDE and Development Tools
+# ===========================================
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+*.code-workspace
+
+# ===========================================
+# Operating System Files
+# ===========================================
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+### Windows ###
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+### Linux ###
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# Security and Secrets
+# ===========================================
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration files with secrets
+application-local.properties
+application-dev.properties
+application-prod.properties
+application-staging.properties
+application-test.properties
+application-docker.properties
+
+# Database credentials
+database.properties
+db.properties
+datasource.properties
+
+# API keys and tokens
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# AWS credentials
+.aws/
+aws-credentials.json
+aws-config.json
+
+# ===========================================
+# Terraform
+# ===========================================
+
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
+.terraformrc
+terraform.rc
+
+# Terraform plan files
+*.tfplan
+*.tfplan.*
+
+# ===========================================
+# Docker
+# ===========================================
+
+# Docker files
+.dockerignore
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ===========================================
+# Logs and Runtime
+# ===========================================
+
+# Log files
+*.log
+*.log.*
+logs/
+log/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# ===========================================
+# Application Specific
+# ===========================================
+
+# Spring Boot specific
+application-*.properties
+!application.properties
+!application-*.yml
+!application.yml
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Cache directories
+.cache/
+cache/
+
+# ===========================================
+# CI/CD and Build Tools
+# ===========================================
+
+# GitHub Actions
+.github/workflows/*.yml.bak
+.github/workflows/*.yaml.bak
+
+# Jenkins
+.jenkins/
+jenkins/
+
+# Build artifacts
+build/
+dist/
+out/
+
+# ===========================================
+# Database and Data Files
+# ===========================================
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# Data files
+data/
+*.csv
+*.json
+*.xml
+
+# ===========================================
+# Documentation and Help
+# ===========================================
+
+# Help files
+HELP.md
+README.md.bak
+*.md.bak
+
+# ===========================================
+# Node.js (if using frontend tools)
+# ===========================================
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================================
+# Backup Files
+# ===========================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# ===========================================
+# IDE and Editor Files
+# ===========================================
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================================
+# Application Specific (Your Project)
+# ===========================================
+
+# Your specific application files
+uploads/
+files/
+static/uploads/
+public/uploads/
+
+# Game specific files
+game-data/
+scores/
+leaderboard/
+
+# Email templates (if any)
+email-templates/
+templates/
+
+# ===========================================
+# Security Scanning Results
+# ===========================================
+
+# Security scan results
+security-scan-results/
+owasp-reports/
+dependency-check-reports/
+spotbugs-reports/
+pmd-reports/
+checkstyle-reports/
+
+# ===========================================
+# Monitoring and Metrics
+# ===========================================
+
+# Monitoring files
+metrics/
+monitoring/
+health-checks/
+
+# ===========================================
+# Local Development
+# ===========================================
+
+# Local development files
+local/
+dev/
+development/
+
+# Personal notes
+notes/
+personal/
+todo/
